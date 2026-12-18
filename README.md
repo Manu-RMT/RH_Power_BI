@@ -1,239 +1,113 @@
-# 👥 HR Dashboard - Analyse des Ressources Humaines avec Power BI
+# 👥 HR Dashboard | Power BI
 
 ## 📖 Présentation
 
-Ce projet présente la réalisation d'un tableau de bord RH développé avec Power BI afin d'aider les responsables des ressources humaines et les managers à piloter les principaux indicateurs sociaux de l'entreprise.
+Ce projet présente un **tableau de bord RH interactif développé avec Power BI**, permettant d'analyser les effectifs, les promotions, les départs à la retraite et les caractéristiques des collaborateurs.
 
-L'objectif est de centraliser les données RH, faciliter leur analyse et fournir une vision claire de la population de l'entreprise grâce à des indicateurs dynamiques et interactifs.
+L'objectif est de fournir aux responsables RH une vision synthétique et détaillée des indicateurs sociaux afin de faciliter le pilotage des ressources humaines et la prise de décision.
 
-Le projet a été développé au format **PBIP (Power BI Project)** permettant un versioning efficace avec GitHub et une meilleure gestion des développements Power BI. 【1-4d662e】
-
----
-
-## 🎯 Objectifs du Projet
-
-Le tableau de bord permet notamment :
-
-- Suivre les effectifs de l'entreprise
-- Analyser la répartition des collaborateurs
-- Mesurer le turnover
-- Analyser l'absentéisme
-- Identifier les tendances RH
-- Faciliter la prise de décision des responsables RH
-- Disposer d'indicateurs sociaux fiables et actualisés
+Le projet utilise le format **PBIP (Power BI Project)** pour faciliter le versioning avec GitHub.
 
 ---
 
-## 🏛️ Architecture
+## 🎯 Objectifs
 
-```text
-Sources RH
-     │
-     ▼
-Préparation des données
-     │
-     ▼
-Modèle sémantique Power BI
-     │
-     ▼
-Mesures DAX
-     │
-     ▼
-Tableaux de bord RH
-```
+- 👥 Suivre les effectifs et leur répartition
+- 📈 Analyser les promotions et les évolutions professionnelles
+- 🔄 Anticiper les départs à la retraite
+- 🏢 Étudier la répartition des collaborateurs par service
+- ⏱️ Analyser les heures supplémentaires et les déplacements
+- 🎯 Faciliter la prise de décision RH
+
+---
+
+## 📸 Démonstration du Dashboard
+
+Le rapport Power BI comprend **3 pages interactives**.
+
+### 🏠 1. Accueil | Vue d'ensemble RH
+
+Vue globale des effectifs, de la répartition hommes/femmes, de l'ancienneté et des différents services.
+
+<img width="640" height="370" alt="Dashboard RH - Accueil" src="https://github.com/user-attachments/assets/bbfc3cd7-c1a4-4fae-8bd7-43cd7ec18c8b" />
+
+
+### 📊 2. Détails | Départs et Promotions
+
+Analyse détaillée des promotions, des départs à la retraite, de l'âge moyen et des collaborateurs concernés.
+
+<img width="614" height="370" alt="Dashboard RH - Détails" src="https://github.com/user-attachments/assets/997fddbc-b608-48c7-8620-b3c359b67d38" />
+
+
+### 🎯 3. Décisions | Pilotage RH
+
+Suivi des promotions, des retraites, des heures supplémentaires, des déplacements professionnels et des évaluations des collaborateurs.
+
+<img width="609" height="371" alt="Dashboard RH - Décision" src="https://github.com/user-attachments/assets/1913ddd6-615c-473f-8cac-b8000c96dbff" />
+
+
+---
+
+## 📊 Indicateurs Clés
+
+| Indicateur | Valeur |
+|---|---:|
+| 👥 Effectif total | 1 470 |
+| 👨 Hommes | 882 (60 %) |
+| 👩 Femmes | 588 (40 %) |
+| ✅ Collaborateurs en service | 1 440 |
+| 📈 En attente de promotion | 72 |
+| 🔄 Prochaines retraites | 30 |
+| ⭐ Notes hautes | 84,63 % |
+
+Les indicateurs sont interactifs et peuvent être analysés selon plusieurs critères : service, genre, domaine d'étude et tranche d'âge.
+
+---
+
+## 🛠️ Technologies Utilisées
+
+- **Power BI Desktop** : création des tableaux de bord
+- **Power Query** : préparation et transformation des données
+- **DAX** : calcul des indicateurs RH
+- **PBIP** : organisation et versioning du projet
+- **Git / GitHub** : gestion des versions
 
 ---
 
 ## 📂 Structure du Projet
 
 ```text
-RH_Power_BI
+RH_Power_BI/
 │
 ├── Sources/
-│   └── Données RH
+├── Images/
+│   ├── accueil.png
+│   ├── details.png
+│   └── decisions.png
 │
 ├── HR Dashboard.SemanticModel/
-│   ├── Tables
-│   ├── Relations
-│   ├── Mesures DAX
-│   └── Modèle sémantique
-│
 ├── HR Dashboard.Report/
-│   ├── Pages du rapport
-│   ├── Visuels
-│   └── KPIs RH
-│
-└── HR Dashboard.pbip
+├── HR Dashboard.pbip
+└── README.md
 ```
-
-Le dépôt contient les données sources, le modèle sémantique Power BI ainsi que les rapports du tableau de bord RH. 【1-4d662e】
-
----
-
-## 📊 Indicateurs RH
-
-### 👥 Effectifs
-
-- Nombre de collaborateurs
-- Répartition par département
-- Répartition par service
-- Répartition par poste
-- Répartition géographique
-
-### 📈 Recrutement
-
-- Nombre d'embauches
-- Évolution des recrutements
-- Répartition des nouvelles recrues
-- Analyse des mouvements du personnel
-
-### 🔄 Turnover
-
-- Taux de rotation du personnel
-- Départs volontaires
-- Départs involontaires
-- Analyse des tendances
-
-### 🏖️ Absentéisme
-
-- Taux d'absentéisme
-- Nombre de jours d'absence
-- Répartition des absences
-- Analyse par service
-
-### 💰 Masse salariale
-
-- Évolution de la masse salariale
-- Coût moyen par collaborateur
-- Répartition des rémunérations
-
-### 📚 Formation
-
-- Nombre de formations suivies
-- Heures de formation
-- Répartition par département
-- Suivi des compétences
-
----
-
-## 📈 Fonctionnalités du Dashboard
-
-### Navigation Interactive
-
-- Filtres dynamiques
-- Segments temporels
-- Analyse multi-critères
-- Drill-down
-- Cross-filtering
-
-### Visualisations
-
-- KPIs RH
-- Cartes de synthèse
-- Histogrammes
-- Courbes d'évolution
-- Graphiques de répartition
-- Tableaux analytiques
-
-### Analyse
-
-- Comparaison des périodes
-- Tendances RH
-- Détection des écarts
-- Pilotage des indicateurs sociaux
-
----
-
-## 🧮 Modélisation Power BI
-
-Le modèle suit les bonnes pratiques de la Business Intelligence :
-
-### Modèle Étoile
-
-- Tables de dimensions
-- Tables de faits
-- Relations optimisées
-
-### Mesures DAX
-
-- Calculs RH avancés
-- Indicateurs temporels
-- Ratios de performance
-- Mesures de comparaison
-
-### Optimisation
-
-- Performance des rapports
-- Réduction des temps de calcul
-- Navigation fluide
-
----
-
-## 🛠️ Technologies Utilisées
-
-- Power BI Desktop
-- DAX
-- Power Query
-- PBIP (Power BI Project)
-- GitHub
-- Modélisation décisionnelle
 
 ---
 
 ## 🚀 Installation
 
-### Cloner le dépôt
+**1. Cloner le dépôt**
 
 ```bash
 git clone https://github.com/Manu-RMT/RH_Power_BI.git
 ```
 
-### Ouvrir le projet
+**2. Ouvrir le projet**
 
-```text
-HR Dashboard.pbip
-```
+Ouvrir le fichier `HR Dashboard.pbip` avec Power BI Desktop.
 
-### Actualiser les données
+**3. Actualiser les données**
 
-1. Vérifier les connexions de données
-2. Actualiser le modèle
-3. Consulter les tableaux de bord
-
----
-
-## 🎯 Compétences Mises en Œuvre
-
-✅ Data Visualization
-
-✅ Modélisation Power BI
-
-✅ DAX avancé
-
-✅ Power Query
-
-✅ Conception de KPIs RH
-
-✅ Analyse des données RH
-
-✅ Reporting décisionnel
-
-✅ Gestion de projet PBIP
-
-✅ Versioning Git/GitHub
-
----
-
-## 📋 Cas d'Usage
-
-Cette solution permet :
-
-- Le pilotage des ressources humaines
-- Le suivi des effectifs
-- L'analyse de l'absentéisme
-- L'analyse du turnover
-- Le reporting social
-- L'aide à la décision RH
+Vérifier les connexions aux sources de données, puis actualiser le modèle.
 
 ---
 
@@ -243,10 +117,8 @@ Cette solution permet :
 
 Data Analyst | BI Developer | Power BI
 
-GitHub : https://github.com/Manu-RMT
+🔗 [GitHub](https://github.com/Manu-RMT)
 
 ---
 
-## 📄 Licence
-
-Projet réalisé dans un contexte d'apprentissage et de démonstration des compétences en Business Intelligence, Data Analytics et Ressources Humaines.
+⭐ Projet réalisé dans le cadre de mon portfolio **Business Intelligence & Data Analytics**.
